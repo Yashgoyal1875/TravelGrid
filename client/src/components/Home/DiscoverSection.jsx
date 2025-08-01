@@ -28,8 +28,8 @@ const destinations = [
 const DiscoverSection = () => {
   const navigate = useNavigate();
 
-  const handleBookNowClick = () => {
-    navigate(`/package/${pkg.id}`);
+  const handleBookNowClick = (packageId) => {
+    navigate(`/package/${packageId}`);
   };
 
   const handleDiscoverMore = () => {
@@ -50,7 +50,7 @@ const DiscoverSection = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 px-2 mb-16">
           {destinations.map((place, index) => (
-            <DiscoverCard key={index} index={index} place={place} handleBookNowClick={() => navigate(`/package/${index+5}`)} />
+            <DiscoverCard key={index} index={index} place={place} handleBookNowClick={() => handleBookNowClick(index+5)} />
           ))}
         </div>
 

@@ -36,7 +36,7 @@ class ErrorBoundary extends Component {
                             <p className="text-gray-300">We're sorry, but we've encountered an unexpected error.</p>
                         </div>
 
-                        {process.env.NODE_ENV === 'development' && (
+                        {import.meta.env.DEV && (
                             <div className="mb-8">
                                 <h2 className="text-xl font-semibold text-pink-300 mb-3">Developer Information:</h2>
                                 <div className="bg-gray-900 border border-gray-700 rounded-lg p-4 overflow-auto max-h-60">

@@ -1,5 +1,5 @@
 const express = require('express')
-const verifyJWT = require('../middleware/auth.js')
+const { verifyJWT } = require('../middleware/auth.js')
 
 const {getAllBooking, addBooking, getBooking, editBooking, deleteBooking} = require('../controller/bookingController.js')
 

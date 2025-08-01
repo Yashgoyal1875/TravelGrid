@@ -1,7 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const {createPost,getAllPosts,addReply,getRepliesByPostId,getPostById,getPostByType} = require('../controller/postController');
-const verifyToken = require('../middleware/auth');
+const { verifyJWT: verifyToken } = require('../middleware/auth');
 
 router.post('/createPost',verifyToken,createPost);
 router.get('/allPosts',getAllPosts);

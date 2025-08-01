@@ -1,5 +1,4 @@
 const express = require('express');
-const bookingRoutes = require("./routes/booking.js");
 const cors = require('cors');
 require('dotenv').config();
 
